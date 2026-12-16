@@ -6,6 +6,7 @@ const { isFileExist } = require('cy-verify-downloads')
 const { defineConfig } = require('cypress')
 
 module.exports = defineConfig({
+  projectId: "z6vsn2",
   e2e: {
     setupNodeEvents(on, config) {
 
