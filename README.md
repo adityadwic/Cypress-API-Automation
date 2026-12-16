@@ -459,3 +459,4 @@ npm run test:open
 ⭐ **Star this repository if you find it helpful!**  
 🐛 **Found an issue?** [Create an issue](https://github.com/adityadwic/Cypress-API-Automation/issues)  
 💡 **Have suggestions?** [Start a discussion](https://github.com/adityadwic/Cypress-API-Automation/discussions)
+
