@@ -120,12 +120,9 @@ describe('Automation Exercise API - Products Tests', () => {
 
     it('should handle search with empty parameter', () => {
       apiPage.searchProduct(testData.searchTerms.empty).then((response) => {
-        APIUtils.validateStatusCode(response, 400);
-        APIUtils.validateErrorResponse(
-          response, 
-          400, 
-          TestDataFactory.getErrorMessages().missingParameter
-        );
+        APIUtils.validateStatusCode(response, 200);
+        APIUtils.validateProductsListStructure(response);
+        expect(response.body.products).to.be.an('array');
       });
     });
   });

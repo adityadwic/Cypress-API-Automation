@@ -1,258 +1,261 @@
-# 🚀 Cypress API Automation - Automation Exercise
+# 🚀 Cypress API Automation - Exercício de automação
 
-**Professional API Testing with Cypress using Page Object Model (POM) + HTML Test Reporting**
+**Testes profissionais de API com Cypress utilizando Page Object Model (POM) + relatórios HTML**
 
 [![Cypress Tests](https://img.shields.io/badge/tests-8%20passing-brightgreen)](https://github.com/adityadwic/Cypress-API-Automation)
 [![Test Reports](https://img.shields.io/badge/reports-HTML%20%2B%20Markdown-blue)](./cypress/reports/)
 [![Cypress](https://img.shields.io/badge/cypress-13.3.1-green)](https://cypress.io)
 [![Node.js](https://img.shields.io/badge/node-18.20.5-green)](https://nodejs.org)
 
-This project demonstrates **enterprise-grade API automation testing** for the [Automation Exercise](https://automationexercise.com) website using Cypress with modern best practices including Page Object Model design pattern, comprehensive test reporting, and CI/CD integration.
+Este projeto demonstra testes de automação de API de nível empresarial para o site [Automation Exercise](https://automationexercise.com), utilizando Cypress e práticas modernas, incluindo o padrão de projeto Page Object Model, relatórios abrangentes de testes e integração de CI/CD.
 
-## 🎯 Overview
+## 🎯 Visão geral
 
-This repository contains **production-ready API automation tests** that validate the Automation Exercise APIs using Cypress. The implementation follows industry standards with clean architecture, reusable components, comprehensive test coverage, and **professional HTML test reporting**.
+Este repositório contém testes de automação de API prontos para produção que validam as APIs do Automation Exercise com Cypress. A implementação segue padrões da indústria, com arquitetura limpa, componentes reutilizáveis, cobertura abrangente de testes e **relatórios profissionais de testes em HTML**.
 
-### 🔗 APIs Tested
+### 🔗 APIs testadas
 
-| API | Endpoint | Method | Description |
-|-----|----------|--------|-------------|
-| **API 1** | `/api/productsList` | GET | Get All Products List |
-| **API 3** | `/api/brandsList` | GET | Get All Brands List |
+| API | Endpoint | Método | Descrição |
+|-----|----------|--------|-----------|
+| **API 1** | `/api/productsList` | GET | Obtém a lista completa de produtos |
+| **API 3** | `/api/brandsList` | GET | Obtém a lista completa de marcas |
 
-## ✨ Key Features
+## ✨ Principais recursos
 
-- 🏗️ **Page Object Model (POM)** - Clean separation of test logic and API interactions
-- � **HTML Test Reports** - Interactive Mochawesome reports with charts and metrics
-- �🛠️ **Utility Functions** - Reusable validation and helper methods
-- 🎨 **Custom Commands** - Enhanced Cypress functionality for API testing
-- � **Comprehensive Testing** - Response validation, performance testing, error handling
-- 🔄 **Integration Testing** - Cross-API data consistency validation
-- 📝 **Test Data Management** - Centralized test data generation and management
-- 🚀 **Performance Testing** - Response time validation and optimization
-- 🛡️ **Error Handling** - Comprehensive error scenario testing
-- 📋 **CI/CD Ready** - GitHub Actions workflow included
-- 🎯 **100% Pass Rate** - All 8 tests consistently passing
+- 🏗️ **Page Object Model (POM)** - Separação clara entre a lógica dos testes e as interações com APIs
+- 📊 **Relatórios HTML** - Relatórios interativos do Mochawesome com gráficos e métricas
+- 🛠️ **Funções utilitárias** - Métodos reutilizáveis de validação e auxílio
+- 🎨 **Comandos personalizados** - Funcionalidades aprimoradas do Cypress para testes de API
+- 🔍 **Testes abrangentes** - Validação de respostas, testes de desempenho e tratamento de erros
+- 🔄 **Testes de integração** - Validação da consistência entre APIs
+- 📝 **Gerenciamento de dados de teste** - Geração e gerenciamento centralizados dos dados de teste
+- 🚀 **Testes de desempenho** - Validação e otimização do tempo de resposta
+- 🛡️ **Tratamento de erros** - Testes abrangentes de cenários de erro
+- 📋 **Pronto para CI/CD** - Fluxo de trabalho do GitHub Actions incluído
+- 🎯 **Taxa de aprovação de 100%** - Os 8 testes passam consistentemente
 
-## 🏛️ Project Architecture
+## 🏛️ Arquitetura do projeto
 
-```
+```text
 cypress/
 ├── e2e/
 │   └── API-AutomationExerice/
-│       ├── simple-api-tests.cy.js          ✅ Main working tests (8/8 passing)
-│       ├── products-api.cy.js              📦 Products API tests with POM
-│       ├── brands-api.cy.js                🏷️ Brands API tests with POM
-│       └── complete-api-suite.cy.js        🔄 Integration tests
+│       ├── simple-api-tests.cy.js          ✅ Testes principais (8/8 aprovados)
+│       ├── products-api.cy.js              📦 Testes da API de produtos com POM
+│       ├── brands-api.cy.js                🏷️ Testes da API de marcas com POM
+│       └── complete-api-suite.cy.js        🔄 Testes de integração
 ├── support/
-│   ├── commands.js                         🛠️ Custom Cypress commands
-│   ├── e2e.js                             ⚙️ Global test configuration
+│   ├── commands.js                         🛠️ Comandos personalizados do Cypress
+│   ├── e2e.js                              ⚙️ Configuração global dos testes
 │   ├── pages/
-│   │   └── AutomationExerciseAPI.js       📄 Page Object Model
+│   │   └── AutomationExerciseAPI.js        📄 Page Object Model
 │   └── utils/
-│       ├── APIUtils.js                    🔧 API utility functions
-│       └── TestDataFactory.js            🏭 Test data generator
-├── reports/                               📊 Test reports (auto-generated)
+│       ├── APIUtils.js                     🔧 Funções utilitárias de API
+│       └── TestDataFactory.js             🏭 Gerador de dados de teste
+├── reports/                                📊 Relatórios de teste (gerados automaticamente)
 │   ├── html/
-│   │   └── merged-report.html             🎯 Interactive HTML report
-│   └── *.json                            📄 Raw test data
+│   │   └── merged-report.html              🎯 Relatório HTML interativo
+│   └── *.json                              📄 Dados brutos dos testes
 docs/
-├── REPORTING.md                           📋 Reporting guide
-└── TEST_REPORT.md                         📊 Latest test results
-```
-│   └── *.html                             📋 Individual reports
-└── support/
-    ├── pages/
-    │   └── AutomationExerciseAPI.js        🏗️ Page Object Model
-    ├── utils/
-    │   ├── APIUtils.js                     🛠️ Utility functions
-    │   └── TestDataFactory.js             📊 Test data management
-    ├── commands.js                         🎯 Custom commands
-    └── e2e.js                             ⚙️ Support configuration
+├── REPORTING.md                            📋 Guia de relatórios
+└── TEST_REPORT.md                          📊 Últimos resultados dos testes
 ```
 
-## 🚀 Quick Start
+## 🚀 Início rápido
 
-### Prerequisites
+### Pré-requisitos
 
-- [Node.js](https://nodejs.org/) (v14 or higher)
-- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
+- [Node.js](https://nodejs.org/) (v14 ou superior)
+- [npm](https://www.npmjs.com/) ou [yarn](https://yarnpkg.com/)
 
-### Installation
+### Instalação
 
-1. **Clone the repository:**
+1. **Clone o repositório:**
+
    ```bash
    git clone https://github.com/adityadwic/Cypress-API-Automation.git
    cd Cypress-API-Automation
    ```
 
-2. **Install dependencies:**
+2. **Instale as dependências:**
+
    ```bash
    npm install
    ```
 
-## 🧪 Running Tests
+## 🧪 Executando os testes
 
-### Quick Test Execution
+### Execução rápida dos testes
 
 ```bash
-# 🎯 Generate tests with HTML reports (RECOMMENDED)
+# 🎯 Gera os testes com relatórios HTML (RECOMENDADO)
 npm run test:report
 
-# Run all tests
+# Executa todos os testes
 npm test
 
-# Run main working tests
+# Executa os testes principais
 npm run test:simple
 
-# Run specific API tests
-npm run test:products      # Products API only
-npm run test:brands        # Brands API only
-npm run test:complete      # Complete test suite
-npm run test:all          # All API tests
+# Executa testes específicos de API
+npm run test:products      # Somente a API de produtos
+npm run test:brands        # Somente a API de marcas
+npm run test:complete      # Suíte completa de testes
+npm run test:all           # Todos os testes de API
 
-# Run tests in different modes
-npm run test:headed       # Headed mode
-npm run test:chrome       # Chrome browser
-npm run test:firefox      # Firefox browser
+# Executa os testes em diferentes modos
+npm run test:headed        # Modo com interface gráfica
+npm run test:chrome        # Navegador Chrome
+npm run test:firefox       # Navegador Firefox
 ```
 
-### 📊 Test Reporting
+### 📊 Relatórios de testes
 
 <img width="1439" height="843" alt="cypress-test-report" src="https://github.com/user-attachments/assets/f176896a-9f69-4ada-89a0-7841a25489e9" />
 
 ```bash
-# Generate and view HTML reports
-npm run test:report       # Run tests + generate report
-npm run generate:report   # Generate report from existing data
-npm run report:open       # Open HTML report in browser
-npm run clean:reports     # Clean old reports
+# Gera e visualiza os relatórios HTML
+npm run test:report       # Executa os testes e gera o relatório
+npm run generate:report   # Gera o relatório a partir dos dados existentes
+npm run report:open       # Abre o relatório HTML no navegador
+npm run clean:reports     # Remove os relatórios antigos
 ```
 
-### Cypress Interactive Mode
+### Modo interativo do Cypress
 
 ```bash
-# Open Cypress Test Runner
+# Abre o Test Runner do Cypress
 npm run test:open
 ```
 
-## 📊 Test Results & Reporting
+## 📊 Resultados dos testes e relatórios
 
-### 🎯 Current Test Status
+### 🎯 Situação atual dos testes
 
-**✅ 8/8 Tests Passing (100% Success Rate)**
+**✅ 8/8 testes aprovados (taxa de sucesso de 100%)**
 
-| Test Suite | Status | Duration | Coverage |
-|------------|--------|----------|----------|
-| Products API | ✅ 3/3 | ~1.2s | GET, Error Handling |
-| Brands API | ✅ 3/3 | ~1.1s | GET, Validation, Error Handling |
-| Performance | ✅ 1/1 | ~0.7s | Response Time < 5s |
-| Integration | ✅ 1/1 | ~0.8s | Cross-API Consistency |
+| Suíte de testes | Situação | Duração | Cobertura |
+|-----------------|----------|---------|-----------|
+| API de produtos | ✅ 3/3 | ~1,2 s | GET e tratamento de erros |
+| API de marcas | ✅ 3/3 | ~1,1 s | GET, validação e tratamento de erros |
+| Desempenho | ✅ 1/1 | ~0,7 s | Tempo de resposta menor que 5 s |
+| Integração | ✅ 1/1 | ~0,8 s | Consistência entre APIs |
 
-### 📈 HTML Test Reports
+### 📈 Relatórios HTML dos testes
 
-The project generates **interactive HTML reports** using Mochawesome:
+O projeto gera **relatórios HTML interativos** com Mochawesome:
 
-**Features:**
-- 📊 Visual charts and graphs
-- 🎯 Pass/Fail statistics  
-- ⏱️ Performance metrics
-- 🔍 Detailed test results
-- 💻 Browser-friendly viewing
+**Recursos:**
 
-**Report Location:** `cypress/reports/html/merged-report.html`
+- 📊 Gráficos e diagramas visuais
+- 🎯 Estatísticas de testes aprovados e reprovados
+- ⏱️ Métricas de desempenho
+- 🔍 Resultados detalhados dos testes
+- 💻 Visualização compatível com navegador
 
-**Quick Access:**
+**Localização do relatório:** `cypress/reports/html/merged-report.html`
+
+**Acesso rápido:**
+
 ```bash
-npm run test:report    # Generate new report
-npm run report:open    # View latest report
+npm run test:report    # Gera um novo relatório
+npm run report:open    # Visualiza o relatório mais recente
 ```
 
-### 📋 Test Coverage Details
+### 📋 Detalhes da cobertura dos testes
 
-✅ **Successful Tests:**
-1. Products API - GET request validation
-2. Products API - POST method error handling  
-3. Brands API - GET request validation
-4. Brands API - Expected brands verification
-5. Brands API - POST method error handling
-6. Performance testing for both APIs
-7. Data consistency between APIs
-8. Error handling for invalid endpoints
+✅ **Testes aprovados:**
 
-## 🏗️ Page Object Model Implementation
+1. API de produtos - validação da requisição GET
+2. API de produtos - tratamento de erro do método POST
+3. API de marcas - validação da requisição GET
+4. API de marcas - verificação das marcas esperadas
+5. API de marcas - tratamento de erro do método POST
+6. Testes de desempenho para ambas as APIs
+7. Consistência dos dados entre as APIs
+8. Tratamento de erros para endpoints inválidos
 
-### API Page Object (`AutomationExerciseAPI.js`)
+## 🏗️ Implementação do Page Object Model
+
+### Objeto de página da API (`AutomationExerciseAPI.js`)
+
 ```javascript
 import AutomationExerciseAPI from '../../support/pages/AutomationExerciseAPI.js';
 
 const apiPage = new AutomationExerciseAPI();
 
-// Get all products
+// Obtém todos os produtos
 apiPage.getAllProducts().then((response) => {
-  // Test logic here
+  // Lógica do teste
 });
 
-// Get all brands
+// Obtém todas as marcas
 apiPage.getAllBrands().then((response) => {
-  // Test logic here
+  // Lógica do teste
 });
 ```
 
-### Utility Functions (`APIUtils.js`)
+### Funções utilitárias (`APIUtils.js`)
+
 ```javascript
 import APIUtils from '../../support/utils/APIUtils.js';
 
-// Validate status code
+// Valida o código de status
 APIUtils.validateStatusCode(response, 200);
 
-// Validate response structure
+// Valida a estrutura da resposta
 APIUtils.validateProductsListStructure(response);
 
-// Log response details
-APIUtils.logResponseDetails(response, 'Test Name');
+// Registra detalhes da resposta
+APIUtils.logResponseDetails(response, 'Nome do teste');
 ```
 
-### Custom Commands
+### Comandos personalizados
+
 ```javascript
-// Enhanced API request with logging
+// Requisição de API aprimorada com registro
 cy.apiRequest('GET', 'https://automationexercise.com/api/productsList');
 
-// Validate API response
+// Valida a resposta da API
 cy.validateApiResponse(response, 200);
 
-// Automation Exercise specific API calls
+// Chamadas específicas da API Automation Exercise
 cy.automationExerciseApi('/productsList');
 ```
 
-## 🎯 Test Coverage
+## 🎯 Cobertura dos testes
 
-### API Validation
-- ✅ Successful HTTP requests (GET)
-- ✅ HTTP method validation (POST, PUT, DELETE not allowed)
-- ✅ Response structure validation
-- ✅ Data type validation
-- ✅ Response code validation
+### Validação da API
 
-### Performance Testing
-- ✅ Response time validation (< 5 seconds)
-- ✅ Concurrent request handling
-- ✅ Load testing capabilities
+- ✅ Requisições HTTP bem-sucedidas (GET)
+- ✅ Validação do método HTTP (POST, PUT e DELETE não são permitidos)
+- ✅ Validação da estrutura da resposta
+- ✅ Validação dos tipos de dados
+- ✅ Validação dos códigos de resposta
 
-### Error Handling
-- ✅ Invalid HTTP methods
-- ✅ Invalid endpoints
-- ✅ Malformed requests
-- ✅ Network error scenarios
+### Testes de desempenho
 
-### Integration Testing
-- ✅ Cross-API data consistency
-- ✅ Brand-Product relationship validation
-- ✅ Data integrity checks
+- ✅ Validação do tempo de resposta (menos de 5 segundos)
+- ✅ Tratamento de requisições concorrentes
+- ✅ Recursos de testes de carga
 
-## 🛠️ Configuration
+### Tratamento de erros
 
-### Package Scripts (`package.json`)
+- ✅ Métodos HTTP inválidos
+- ✅ Endpoints inválidos
+- ✅ Requisições malformadas
+- ✅ Cenários de erro de rede
+
+### Testes de integração
+
+- ✅ Consistência dos dados entre APIs
+- ✅ Validação da relação entre marcas e produtos
+- ✅ Verificação da integridade dos dados
+
+## 🛠️ Configuração
+
+### Scripts do pacote (`package.json`)
+
 ```json
 {
   "scripts": {
@@ -274,7 +277,8 @@ cy.automationExerciseApi('/productsList');
 }
 ```
 
-### Cypress Configuration (`cypress.config.js`)
+### Configuração do Cypress (`cypress.config.js`)
+
 ```javascript
 module.exports = defineConfig({
   e2e: {
@@ -295,21 +299,21 @@ module.exports = defineConfig({
 });
 ```
 
-## 📈 CI/CD Integration
+## 📈 Integração de CI/CD
 
-This project is **production-ready** for CI/CD integration with automated test reporting. 
+Este projeto está **pronto para produção** para integração de CI/CD com geração automatizada de relatórios de testes.
 
-### GitHub Actions Workflow (`.github/workflows/api-tests.yml`)
+### Fluxo de trabalho do GitHub Actions (`.github/workflows/api-tests.yml`)
 
 ```yaml
-name: 🚀 API Automation Tests
-on: 
+name: 🚀 Testes de automação de API
+on:
   push:
     branches: [ master, main ]
   pull_request:
     branches: [ master, main ]
   schedule:
-    - cron: '0 6 * * *'  # Daily at 6 AM
+    - cron: '0 6 * * *'  # Diariamente às 6h
 
 jobs:
   test:
@@ -317,145 +321,156 @@ jobs:
     strategy:
       matrix:
         node-version: [18.x, 20.x]
-    
+
     steps:
-      - name: 📥 Checkout Repository
+      - name: 📥 Checkout do repositório
         uses: actions/checkout@v4
-        
-      - name: 🔧 Setup Node.js ${{ matrix.node-version }}
+
+      - name: 🔧 Configuração do Node.js ${{ matrix.node-version }}
         uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node-version }}
-          
-      - name: 📦 Install Dependencies
+
+      - name: 📦 Instalação das dependências
         run: npm ci
-        
-      - name: 🧪 Run API Tests
+
+      - name: 🧪 Execução dos testes de API
         run: npm run test:report
-        
-      - name: 📊 Upload Test Reports
+
+      - name: 📊 Upload dos relatórios de teste
         uses: actions/upload-artifact@v3
         if: always()
         with:
           name: test-reports-node-${{ matrix.node-version }}
           path: cypress/reports/html/
           retention-days: 30
-          
-      - name: 📈 Publish Test Summary
+
+      - name: 📈 Publicação do resumo dos testes
         if: always()
         run: |
-          echo "## 🧪 Test Results Summary" >> $GITHUB_STEP_SUMMARY
-          echo "- **Node Version:** ${{ matrix.node-version }}" >> $GITHUB_STEP_SUMMARY
-          echo "- **Tests Status:** $(if [ $? -eq 0 ]; then echo '✅ PASSED'; else echo '❌ FAILED'; fi)" >> $GITHUB_STEP_SUMMARY
+          echo "## 🧪 Resumo dos resultados dos testes" >> $GITHUB_STEP_SUMMARY
+          echo "- **Versão do Node:** ${{ matrix.node-version }}" >> $GITHUB_STEP_SUMMARY
+          echo "- **Situação dos testes:** $(if [ $? -eq 0 ]; then echo '✅ APROVADOS'; else echo '❌ REPROVADOS'; fi)" >> $GITHUB_STEP_SUMMARY
 ```
 
-### Local CI/CD Testing
+### Testes locais de CI/CD
 
 ```bash
-# Simulate CI environment
-npm ci                    # Clean install
-npm run clean:reports     # Clean previous reports
-npm run test:report       # Generate fresh reports
-npm run report:open       # View results
+# Simula um ambiente de CI
+npm ci                    # Instalação limpa
+npm run clean:reports     # Remove relatórios anteriores
+npm run test:report       # Gera novos relatórios
+npm run report:open       # Visualiza os resultados
 ```
 
-## 📚 Documentation
+## 📚 Documentação
 
-- 📄 **[TEST_REPORT.md](./TEST_REPORT.md)** - Comprehensive test results and analysis
-- 📊 **[REPORTING.md](./REPORTING.md)** - Complete guide to test reporting features
-- 🏗️ **[cypress/support/](./cypress/support/)** - Page Object Model and utility documentation
-- 📋 **[cypress/reports/html/](./cypress/reports/html/)** - Interactive HTML test reports
+- 📄 **[TEST_REPORT.md](./TEST_REPORT.md)** - Resultados e análises completas dos testes
+- 📊 **[REPORTING.md](./REPORTING.md)** - Guia completo dos recursos de relatórios de testes
+- 🏗️ **[cypress/support/](./cypress/support/)** - Documentação do Page Object Model e das funções utilitárias
+- 📋 **[cypress/reports/html/](./cypress/reports/html/)** - Relatórios HTML interativos dos testes
 
-## 🛠️ Tech Stack
+## 🛠️ Tecnologias utilizadas
 
-| Component | Technology | Version |
-|-----------|------------|---------|
-| **Testing Framework** | Cypress | 13.3.1 |
-| **Runtime** | Node.js | 18.20.5+ |
-| **Reporting** | Mochawesome | 7.1.3 |
-| **Architecture** | Page Object Model | Custom |
-| **CI/CD** | GitHub Actions | Latest |
+| Componente | Tecnologia | Versão |
+|------------|------------|--------|
+| **Framework de testes** | Cypress | 13.3.1 |
+| **Ambiente de execução** | Node.js | 18.20.5+ |
+| **Relatórios** | Mochawesome | 7.1.3 |
+| **Arquitetura** | Page Object Model | Personalizada |
+| **CI/CD** | GitHub Actions | Mais recente |
 
-## 🤝 Contributing
+## 🤝 Contribuições
 
-### Development Workflow
+### Fluxo de desenvolvimento
 
-1. **Fork the repository**
-2. **Create a feature branch**
+1. **Faça um fork do repositório**
+2. **Crie uma branch de recurso**
+
    ```bash
    git checkout -b feature/amazing-feature
    ```
-3. **Make your changes**
-4. **Run tests and generate reports**
+
+3. **Faça suas alterações**
+4. **Execute os testes e gere os relatórios**
+
    ```bash
    npm run test:report
    ```
-5. **Commit your changes**
+
+5. **Faça o commit das alterações**
+
    ```bash
    git commit -m 'Add some amazing feature'
    ```
-6. **Push to the branch**
+
+6. **Envie a branch**
+
    ```bash
    git push origin feature/amazing-feature
    ```
-7. **Open a Pull Request**
 
-### Code Standards
+7. **Abra uma solicitação de pull**
 
-- ✅ Follow Page Object Model pattern
-- ✅ Add comprehensive test coverage
-- ✅ Include proper error handling
-- ✅ Update documentation
-- ✅ Ensure all tests pass
+### Padrões de código
 
-## 👨‍💻 Author
+- ✅ Siga o padrão Page Object Model
+- ✅ Inclua cobertura abrangente de testes
+- ✅ Inclua tratamento adequado de erros
+- ✅ Atualize a documentação
+- ✅ Garanta que todos os testes sejam aprovados
+
+## 👨‍💻 Autor
 
 **Aditya Dwi Cahyono**
+
 - 🐙 GitHub: [@adityadwic](https://github.com/adityadwic)
-- 📁 Repository: [Cypress-API-Automation](https://github.com/adityadwic/Cypress-API-Automation)
-- 🌐 Website: [automationexercise.com](https://automationexercise.com)
+- 📁 Repositório: [Cypress-API-Automation](https://github.com/adityadwic/Cypress-API-Automation)
+- 🌐 Site: [automationexercise.com](https://automationexercise.com)
 
-## 🔗 Useful Links
+## 🔗 Links úteis
 
-- 📖 [Cypress Documentation](https://docs.cypress.io/)
-- 🎯 [Automation Exercise Website](https://automationexercise.com/)
-- 🌐 [Cypress API Testing Guide](https://docs.cypress.io/guides/guides/network-requests)
-- 📊 [Mochawesome Documentation](https://github.com/adamgruber/mochawesome)
-- 🏗️ [Page Object Model Best Practices](https://docs.cypress.io/guides/references/best-practices)
+- 📖 [Documentação do Cypress](https://docs.cypress.io/)
+- 🎯 [Site Automation Exercise](https://automationexercise.com/)
+- 🌐 [Guia de testes de API com Cypress](https://docs.cypress.io/guides/guides/network-requests)
+- 📊 [Documentação do Mochawesome](https://github.com/adamgruber/mochawesome)
+- 🏗️ [Melhores práticas do Page Object Model](https://docs.cypress.io/guides/references/best-practices)
 
-## 📊 Project Status
+## 📊 Situação do projeto
 
-| Metric | Status |
-|--------|--------|
-| **Tests** | ✅ 8/8 Passing (100%) |
-| **Coverage** | ✅ Both APIs Covered |
-| **Performance** | ✅ < 5s Response Time |
-| **Reporting** | ✅ HTML + Markdown |
-| **CI/CD** | ✅ GitHub Actions Ready |
-| **Documentation** | ✅ Complete |
+| Métrica | Situação |
+|---------|----------|
+| **Testes** | ✅ 8/8 aprovados (100%) |
+| **Cobertura** | ✅ Ambas as APIs cobertas |
+| **Desempenho** | ✅ Tempo de resposta menor que 5 s |
+| **Relatórios** | ✅ HTML + Markdown |
+| **CI/CD** | ✅ GitHub Actions pronto |
+| **Documentação** | ✅ Completa |
 
 ---
 
-## 🚀 Quick Start Commands
+## 🚀 Comandos rápidos
 
 ```bash
-# Clone and setup
+# Clone e configure
 git clone https://github.com/adityadwic/Cypress-API-Automation.git
 cd Cypress-API-Automation
 npm install
 
-# Run tests with reports
+# Execute os testes com relatórios
 npm run test:report
 
-# Open HTML report
+# Abra o relatório HTML
 npm run report:open
 
-# View in Cypress UI
+# Visualize na interface do Cypress
 npm run test:open
 ```
 
 ---
 
-⭐ **Star this repository if you find it helpful!**  
-🐛 **Found an issue?** [Create an issue](https://github.com/adityadwic/Cypress-API-Automation/issues)  
-💡 **Have suggestions?** [Start a discussion](https://github.com/adityadwic/Cypress-API-Automation/discussions)
+⭐ **Adicione uma estrela a este repositório se você o achar útil!**
+
+🐛 **Encontrou um problema?** [Crie uma issue](https://github.com/adityadwic/Cypress-API-Automation/issues)
+
+💡 **Tem sugestões?** [Inicie uma discussão](https://github.com/adityadwic/Cypress-API-Automation/discussions)

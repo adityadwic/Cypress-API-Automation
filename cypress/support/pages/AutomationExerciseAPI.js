@@ -17,6 +17,17 @@ class AutomationExerciseAPI {
     };
   }
 
+  normalizeResponse(response) {
+    if (typeof response.body === 'string') {
+      try {
+        response.body = JSON.parse(response.body);
+      } catch (error) {
+        // Preserve the original body when the endpoint does not return JSON.
+      }
+    }
+    return response;
+  }
+
   /**
    * Get all products list
    * @returns {Cypress.Chainable} Cypress request response
@@ -26,7 +37,7 @@ class AutomationExerciseAPI {
       method: 'GET',
       url: `${this.baseUrl}${this.endpoints.productsList}`,
       failOnStatusCode: false
-    });
+    }).then((response) => this.normalizeResponse(response));
   }
 
   /**
@@ -38,7 +49,7 @@ class AutomationExerciseAPI {
       method: 'GET',
       url: `${this.baseUrl}${this.endpoints.brandsList}`,
       failOnStatusCode: false
-    });
+    }).then((response) => this.normalizeResponse(response));
   }
 
   /**

@@ -2,12 +2,23 @@
  * API Utility class for common API testing operations
  */
 class APIUtils {
+  static normalizeResponse(response) {
+    if (typeof response.body === 'string') {
+      try {
+        response.body = JSON.parse(response.body);
+      } catch (error) {
+        // Preserve non-JSON responses.
+      }
+    }
+  }
+
   /**
    * Validate response status code
    * @param {Cypress.Response} response - Cypress response object
    * @param {number} expectedStatus - Expected status code
    */
   static validateStatusCode(response, expectedStatus) {
+    this.normalizeResponse(response);
     expect(response.status).to.eq(expectedStatus);
   }
 
@@ -71,6 +82,7 @@ class APIUtils {
    * @param {Cypress.Response} response - Cypress response object
    */
   static validateProductsListStructure(response) {
+    this.normalizeResponse(response);
     expect(response.body).to.have.property('responseCode');
     expect(response.body).to.have.property('products');
     
@@ -89,6 +101,7 @@ class APIUtils {
    * @param {Cypress.Response} response - Cypress response object
    */
   static validateBrandsListStructure(response) {
+    this.normalizeResponse(response);
     expect(response.body).to.have.property('responseCode');
     expect(response.body).to.have.property('brands');
     
@@ -144,6 +157,7 @@ class APIUtils {
    * @param {string} expectedMessage - Expected error message
    */
   static validateErrorResponse(response, expectedCode, expectedMessage) {
+    this.normalizeResponse(response);
     expect(response.body).to.have.property('responseCode', expectedCode);
     expect(response.body).to.have.property('message', expectedMessage);
   }
